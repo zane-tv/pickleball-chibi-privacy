@@ -47,15 +47,18 @@
       <li><strong>Mailbox.</strong> In-game mail and gifts sent to your account.</li>
       <li><strong>Reports.</strong> If you report another player's name, or another player reports yours, we store who reported whom and when.</li>
       <li><strong>Online matches.</strong> During online play your moves are relayed through our server to your opponent, and the final score is stored.</li>
-      <li><strong>Purchases.</strong> When in-game purchases are available, they are processed by Google Play. We receive order details needed to deliver your item; we never see your payment card information.</li>
+      <li><strong>Purchases.</strong> Diamond packs are bought through Google Play, which processes the payment. We receive the order ID, the product and the purchase token needed to deliver your diamonds and to handle refunds; we never see your payment card information.</li>
+      <li><strong>Age group.</strong> The game asks for your birth year once and keeps only whether you are 13 or older, not the year itself.</li>
+      <li><strong>Rewarded ads.</strong> When you choose to watch an ad for a reward, Google AdMob tells our server that the ad was watched. We store the reward, the time and AdMob's transaction ID, to pay each reward once and to apply daily limits.</li>
       <li><strong>Email (optional).</strong> Only if you choose to link an email address to your account, we store that address and use one-time codes sent to it.</li>
     </ul>
-    <p>We do <strong>not</strong> collect your location, contacts, photos, microphone or camera data, and the game contains no advertising and no third-party analytics or tracking SDKs.</p>
+    <p>We do <strong>not</strong> collect your location, contacts, photos, microphone or camera data, and we use no third-party analytics SDKs. Advertising is described in section 4.</p>
 
     <h3>2. How we use information</h3>
     <ul>
       <li>To run the game: your account, saving and syncing progress, online matchmaking and private rooms, leaderboards, daily rewards and mail.</li>
       <li>To keep play fair and safe: settling rewards on the server, judging disputed points, filtering offensive names and handling reports.</li>
+      <li>To deliver purchases and ad rewards, and to keep their records for refunds and daily limits.</li>
       <li>To answer your support requests.</li>
     </ul>
 
@@ -64,6 +67,7 @@
 
     <h3>4. Sharing</h3>
     <p>We do not sell or rent your information, and we do not share it with third parties for their own purposes. Our servers run on Cloudflare (Workers, D1 and Durable Objects), which stores and processes data on our behalf. Purchases are handled by Google Play under Google's privacy policy. We may disclose information if required by law.</p>
+    <p><strong>Advertising.</strong> The game offers optional rewarded video ads from Google AdMob; an ad plays only when you tap to watch one. The AdMob SDK collects device information such as the advertising ID, IP address and ad interactions to show, measure and limit ads, as described in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. In the EEA, the UK and Switzerland the game asks for your consent first. Players under 13 never see ads.</p>
 
     <h3>5. Retention and deletion</h3>
     <p>We keep your account data while your account exists. Mail expires 30 days after it is sent. Our hosting provider keeps short-lived technical logs for a few days. You can delete your account and all associated data at any time in the game (Settings &rarr; Account): it is erased 7 days after you confirm, and you can cancel until then. You can also ask us by email; see <a href="delete-account.html">Delete your account</a>. We complete email requests within 30 days. Database backups expire within 30 days after deletion. Uninstalling the game removes the data stored on your device.</p>
@@ -72,10 +76,10 @@
     <p>Data travels between the game and our servers over encrypted HTTPS connections, and sign-in tokens are stored only as hashes.</p>
 
     <h3>7. Children</h3>
-    <p>Pickleball Chibi is intended for players aged 13 and over. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has given us personal information, contact us and we will delete it.</p>
+    <p>Pickleball Chibi is intended for players aged 13 and over. A player who tells the game they are under 13 sees no ads and is offered no purchases. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has given us personal information, contact us and we will delete it.</p>
 
     <h3>8. Your choices</h3>
-    <p>You can change your display name in the game's Profile screen, and you can ask us to access, correct or delete your data by emailing us with the player ID shown in the game's Settings &rarr; Account.</p>
+    <p>You can change your display name in the game's Profile screen, and you can ask us to access, correct or delete your data by emailing us with the player ID shown in the game's Settings &rarr; Account. Where consent is required for ads, you can change your choice in Settings &rarr; Account &rarr; Ad privacy choices. You can reset or delete your advertising ID in your device's settings.</p>
 
     <h3>9. Changes</h3>
     <p>If we change this policy, we will update the effective date above and, for significant changes, let you know in the game.</p>
@@ -94,15 +98,18 @@
       <li><strong>Hộp thư.</strong> Thư và quà trong game gửi tới tài khoản của bạn.</li>
       <li><strong>Báo cáo.</strong> Khi bạn báo cáo tên của người chơi khác, hoặc người khác báo cáo tên của bạn, chúng tôi lưu ai báo cáo ai và vào lúc nào.</li>
       <li><strong>Trận đấu online.</strong> Khi chơi online, thao tác của bạn được chuyển qua máy chủ tới đối thủ, và tỷ số cuối trận được lưu lại.</li>
-      <li><strong>Mua hàng.</strong> Khi game có mua hàng, giao dịch được Google Play xử lý. Chúng tôi chỉ nhận thông tin đơn hàng cần để giao vật phẩm, không bao giờ thấy thông tin thẻ thanh toán của bạn.</li>
+      <li><strong>Mua hàng.</strong> Gói kim cương được mua qua Google Play, nơi xử lý thanh toán. Chúng tôi nhận mã đơn hàng, sản phẩm và mã giao dịch cần để cộng kim cương và xử lý hoàn tiền, không bao giờ thấy thông tin thẻ thanh toán của bạn.</li>
+      <li><strong>Nhóm tuổi.</strong> Game hỏi năm sinh một lần và chỉ lưu bạn đã đủ 13 tuổi hay chưa, không lưu năm sinh.</li>
+      <li><strong>Quảng cáo có thưởng.</strong> Khi bạn chọn xem quảng cáo để nhận thưởng, Google AdMob báo cho máy chủ của chúng tôi rằng quảng cáo đã được xem. Chúng tôi lưu phần thưởng, thời điểm và mã giao dịch của AdMob để mỗi phần thưởng chỉ được trả một lần và áp dụng giới hạn mỗi ngày.</li>
       <li><strong>Email (không bắt buộc).</strong> Chỉ khi bạn tự liên kết email với tài khoản, chúng tôi mới lưu địa chỉ đó và gửi mã một lần tới email này.</li>
     </ul>
-    <p>Chúng tôi <strong>không</strong> thu thập vị trí, danh bạ, ảnh, dữ liệu micro hay camera. Game không có quảng cáo và không dùng SDK phân tích hay theo dõi của bên thứ ba.</p>
+    <p>Chúng tôi <strong>không</strong> thu thập vị trí, danh bạ, ảnh, dữ liệu micro hay camera, và không dùng SDK phân tích của bên thứ ba. Quảng cáo được mô tả ở mục 4.</p>
 
     <h3>2. Chúng tôi dùng thông tin để</h3>
     <ul>
       <li>Vận hành game: tài khoản, lưu và đồng bộ tiến độ, ghép trận online và phòng riêng, bảng xếp hạng, phần thưởng hằng ngày và hộp thư.</li>
       <li>Giữ cho game công bằng và an toàn: máy chủ tính thưởng, phân xử điểm tranh chấp, lọc tên phản cảm và xử lý báo cáo.</li>
+      <li>Giao hàng đã mua và phần thưởng quảng cáo, đồng thời lưu hồ sơ để xử lý hoàn tiền và giới hạn mỗi ngày.</li>
       <li>Trả lời yêu cầu hỗ trợ của bạn.</li>
     </ul>
 
@@ -111,6 +118,7 @@
 
     <h3>4. Chia sẻ thông tin</h3>
     <p>Chúng tôi không bán hay cho thuê thông tin của bạn, và không chia sẻ cho bên thứ ba dùng vào mục đích riêng của họ. Máy chủ của chúng tôi chạy trên Cloudflare (Workers, D1 và Durable Objects), nơi lưu trữ và xử lý dữ liệu thay mặt chúng tôi. Giao dịch mua hàng do Google Play xử lý theo chính sách quyền riêng tư của Google. Chúng tôi có thể cung cấp thông tin khi pháp luật yêu cầu.</p>
+    <p><strong>Quảng cáo.</strong> Game có quảng cáo video có thưởng của Google AdMob, không bắt buộc: quảng cáo chỉ phát khi bạn bấm xem. SDK AdMob thu thập thông tin thiết bị như mã quảng cáo, địa chỉ IP và tương tác với quảng cáo để hiển thị, đo lường và giới hạn quảng cáo, như mô tả trong <a href="https://policies.google.com/technologies/partner-sites?hl=vi">cách Google sử dụng thông tin từ ứng dụng dùng dịch vụ của Google</a>. Ở EEA, Vương quốc Anh và Thụy Sĩ, game hỏi sự đồng ý của bạn trước. Người chơi dưới 13 tuổi không bao giờ thấy quảng cáo.</p>
 
     <h3>5. Thời gian lưu và xóa dữ liệu</h3>
     <p>Dữ liệu tài khoản được giữ trong thời gian tài khoản còn tồn tại. Thư hết hạn sau 30 ngày kể từ khi gửi. Nhật ký kỹ thuật của nhà cung cấp lưu trữ chỉ được giữ vài ngày. Bạn có thể tự xóa tài khoản cùng toàn bộ dữ liệu bất cứ lúc nào trong game (Cài đặt &rarr; Tài khoản): tài khoản bị xóa 7 ngày sau khi bạn xác nhận, trước đó bạn có thể hủy. Bạn cũng có thể yêu cầu qua email; xem <a href="delete-account.html#vi">Xóa tài khoản</a>. Yêu cầu qua email được xử lý xong trong vòng 30 ngày. Bản sao lưu cơ sở dữ liệu hết hạn trong 30 ngày sau khi xóa. Gỡ cài đặt game sẽ xóa dữ liệu lưu trên máy bạn.</p>
@@ -119,10 +127,10 @@
     <p>Dữ liệu giữa game và máy chủ được truyền qua kết nối HTTPS có mã hóa, và mã đăng nhập chỉ được lưu dưới dạng băm.</p>
 
     <h3>7. Trẻ em</h3>
-    <p>Pickleball Chibi dành cho người chơi từ 13 tuổi trở lên. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ dưới 13 tuổi. Nếu bạn cho rằng một trẻ dưới 13 tuổi đã cung cấp thông tin cá nhân cho chúng tôi, hãy liên hệ để chúng tôi xóa.</p>
+    <p>Pickleball Chibi dành cho người chơi từ 13 tuổi trở lên. Người chơi cho game biết mình dưới 13 tuổi sẽ không thấy quảng cáo và không được mời mua hàng. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ dưới 13 tuổi. Nếu bạn cho rằng một trẻ dưới 13 tuổi đã cung cấp thông tin cá nhân cho chúng tôi, hãy liên hệ để chúng tôi xóa.</p>
 
     <h3>8. Lựa chọn của bạn</h3>
-    <p>Bạn có thể đổi tên hiển thị trong màn Hồ sơ của game, và có thể yêu cầu xem, sửa hoặc xóa dữ liệu bằng cách gửi email kèm ID người chơi hiện trong mục Cài đặt &rarr; Tài khoản của game.</p>
+    <p>Bạn có thể đổi tên hiển thị trong màn Hồ sơ của game, và có thể yêu cầu xem, sửa hoặc xóa dữ liệu bằng cách gửi email kèm ID người chơi hiện trong mục Cài đặt &rarr; Tài khoản của game. Ở nơi quảng cáo cần sự đồng ý, bạn có thể đổi lựa chọn trong Cài đặt &rarr; Tài khoản &rarr; Tùy chọn quyền riêng tư quảng cáo. Bạn có thể đặt lại hoặc xóa mã quảng cáo trong phần cài đặt của điện thoại.</p>
 
     <h3>9. Thay đổi chính sách</h3>
     <p>Khi thay đổi chính sách này, chúng tôi sẽ cập nhật ngày hiệu lực ở trên và, với thay đổi quan trọng, thông báo cho bạn trong game.</p>
@@ -141,15 +149,18 @@
       <li><strong>メールボックス。</strong>アカウントに届いたゲーム内メールとプレゼント。</li>
       <li><strong>報告。</strong>他のプレイヤーの名前を報告した場合、または他のプレイヤーがお客様の名前を報告した場合、誰が誰をいつ報告したかを保存します。</li>
       <li><strong>オンライン対戦。</strong>オンライン対戦中の操作はサーバーを経由して対戦相手に送られ、最終スコアが保存されます。</li>
-      <li><strong>購入。</strong>ゲーム内購入が利用できる場合、決済は Google Play が処理します。当方はアイテムの付与に必要な注文情報のみを受け取り、カード情報を見ることはありません。</li>
+      <li><strong>購入。</strong>ダイヤパックは Google Play で購入され、決済は Google Play が処理します。当方はダイヤの付与と返金対応に必要な注文 ID、商品、購入トークンを受け取り、カード情報を見ることはありません。</li>
+      <li><strong>年齢層。</strong>ゲームは生まれた年を一度だけ尋ね、13 歳以上かどうかのみを保存します。生まれた年そのものは保存しません。</li>
+      <li><strong>リワード広告。</strong>報酬のために広告を見ることを選んだ場合、Google AdMob が広告の視聴を当方のサーバーに通知します。報酬を一度だけ付与し、1 日の上限を適用するために、報酬、日時、AdMob の取引 ID を保存します。</li>
       <li><strong>メールアドレス（任意）。</strong>お客様がメールアドレスをアカウントに連携した場合に限り、そのアドレスを保存し、ワンタイムコードを送信します。</li>
     </ul>
-    <p>位置情報、連絡先、写真、マイクやカメラのデータは<strong>収集しません</strong>。ゲームに広告はなく、第三者の分析・トラッキング SDK も使用していません。</p>
+    <p>位置情報、連絡先、写真、マイクやカメラのデータは<strong>収集しません</strong>。第三者の分析 SDK も使用していません。広告については第 4 項をご覧ください。</p>
 
     <h3>2. 情報の利用目的</h3>
     <ul>
       <li>ゲームの提供：アカウント、進行状況の保存と同期、オンラインのマッチングとプライベートルーム、ランキング、毎日の報酬とメールボックス。</li>
       <li>公平で安全なプレイの維持：サーバーでの報酬精算、判定が分かれたポイントの判定、不適切な名前のフィルタリングと報告への対応。</li>
+      <li>購入品と広告報酬の付与、および返金対応と 1 日の上限のための記録の保存。</li>
       <li>お問い合わせへの対応。</li>
     </ul>
 
@@ -158,6 +169,7 @@
 
     <h3>4. 情報の共有</h3>
     <p>当方はお客様の情報を販売・貸与せず、第三者が独自の目的で利用するために共有することもありません。サーバーは Cloudflare（Workers、D1、Durable Objects）上で動作しており、Cloudflare が当方に代わってデータを保存・処理します。購入は Google のプライバシーポリシーに基づき Google Play が処理します。法令により求められた場合は情報を開示することがあります。</p>
+    <p><strong>広告。</strong>ゲームには Google AdMob の任意のリワード動画広告があり、視聴をタップしたときだけ再生されます。AdMob SDK は、広告の表示・効果測定・表示回数の制限のために、広告 ID、IP アドレス、広告への操作などの端末情報を収集します。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するアプリから収集した情報の Google による使用</a>をご覧ください。EEA、英国、スイスでは、最初に同意を確認します。13 歳未満のプレイヤーには広告を表示しません。</p>
 
     <h3>5. 保存期間と削除</h3>
     <p>アカウントのデータはアカウントが存在する間保存します。メールは送信から 30 日後に期限切れになります。ホスティング事業者の技術ログは数日間のみ保存されます。アカウントと関連データは、ゲーム内の「設定」&rarr;「アカウント」からいつでも削除できます。確定から 7 日後に削除され、それまでは取り消せます。メールでの依頼も受け付けます（<a href="delete-account.html#ja">アカウントの削除</a>を参照）。メールでの依頼は 30 日以内に対応します。データベースのバックアップは削除後 30 日以内に失効します。ゲームをアンインストールすると、端末内のデータは削除されます。</p>
@@ -166,10 +178,10 @@
     <p>ゲームとサーバー間の通信は暗号化された HTTPS で行われ、ログイン用トークンはハッシュとしてのみ保存されます。</p>
 
     <h3>7. お子様について</h3>
-    <p>Pickleball Chibi は 13 歳以上のプレイヤーを対象としています。13 歳未満のお子様から故意に個人情報を収集することはありません。13 歳未満のお子様が個人情報を提供したと思われる場合はご連絡ください。削除いたします。</p>
+    <p>Pickleball Chibi は 13 歳以上のプレイヤーを対象としています。13 歳未満と回答したプレイヤーには、広告を表示せず、購入も案内しません。13 歳未満のお子様から故意に個人情報を収集することはありません。13 歳未満のお子様が個人情報を提供したと思われる場合はご連絡ください。削除いたします。</p>
 
     <h3>8. お客様の選択</h3>
-    <p>表示名はゲームのプロフィール画面で変更できます。データの開示・訂正・削除は、ゲームの「設定」&rarr;「アカウント」に表示されるプレイヤー ID を添えてメールでご依頼ください。</p>
+    <p>表示名はゲームのプロフィール画面で変更できます。データの開示・訂正・削除は、ゲームの「設定」&rarr;「アカウント」に表示されるプレイヤー ID を添えてメールでご依頼ください。広告に同意が必要な地域では、「設定」&rarr;「アカウント」&rarr;「広告のプライバシー設定」で選択を変更できます。広告 ID は端末の設定でリセットまたは削除できます。</p>
 
     <h3>9. 変更</h3>
     <p>本ポリシーを変更する場合は、上記の施行日を更新し、重要な変更についてはゲーム内でお知らせします。</p>
